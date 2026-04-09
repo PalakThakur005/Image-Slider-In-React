@@ -1,0 +1,59 @@
+/* CONTAINER */
+.slider-container {
+  position: relative;
+  width: 1000px;
+  margin: 30px auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* OVERLAY */
+.slider-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.8),
+    rgba(0,0,0,0.4),
+    rgba(0,0,0,0.1)
+  );
+  display: flex;
+  align-items: flex-end; /* bottom */
+  justify-content: flex-start; /* left */
+  padding: 40px;
+}
+
+/* LEFT CONTENT */
+.slider-content-left {
+  color: white;
+  max-width: 500px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* TITLE */
+.slider-title {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: white;
+}
+
+/* DESCRIPTION */
+.slider-desc {
+  font-size: 16px;
+  color: #f8fafd;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* RATING */
+.slider-rating {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  backdrop-filter: blur(6px);
+}
+
